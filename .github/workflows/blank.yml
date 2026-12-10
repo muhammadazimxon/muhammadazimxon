@@ -28,6 +28,23 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      # WHY: the public github-readme-stats Vercel instance is rate-limited/down — generate cards ourselves
+      - name: Generate stats card
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: 'username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=C711E1&icon_color=7F52FF&text_color=ffffff&rank_icon=github'
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: 'username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=radical&hide_border=true&bg_color=0D1117&title_color=C711E1&text_color=ffffff'
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Collect artifacts
         run: cp profile-3d-contrib/*.svg dist/
 
