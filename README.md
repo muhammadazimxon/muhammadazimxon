@@ -8,9 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muhammadazimxon&style=for-the-badge&color=C711E1&label=PROFILE+VIEWS" alt="Profile Views"/>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-2EA043?style=for-the-badge&labelColor=0D1117" alt="Status"/>
-</p>
+  <img src="https://komarev.com/ghpvc/?username=muhammadazimxon&style=for-the-badge&color=C711E1&label=PROFILE+VIEWS" alt="Profile Views"/></p>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
