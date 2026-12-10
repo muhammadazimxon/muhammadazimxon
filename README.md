@@ -72,7 +72,7 @@ object Muhammadazimxon : SE {
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ═══════════════════════ 3D CONTRIBUTIONS ═══════════════════════ -->
-<h2 align="center">🌆 My Contribution City</h2>
+<h2 align="center">🌆 My Contribution</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/muhammadazimxon/muhammadazimxon/output/profile-night-rainbow.svg" width="100%" alt="3D Contributions"/>
@@ -88,7 +88,7 @@ object Muhammadazimxon : SE {
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ═══════════════════════ SNAKE ═══════════════════════ -->
-<h2 align="center">🐍 Snake Eating My Commits</h2>
+<h2 align="center">🐍 Snake </h2>
 
 <p align="center">
   <picture>
