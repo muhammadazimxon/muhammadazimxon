@@ -19,7 +19,7 @@
 <h2 align="center">⚡ About Me</h2>
 
 ```kotlin
-object Muhammadazimxon : Developer {
+object Muhammadazimxon : SE {
 
     override val role      = "Software Developer"
     override val languages = listOf("Kotlin", "C++", "Java")
@@ -77,7 +77,7 @@ object Muhammadazimxon : Developer {
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ═══════════════════════ SNAKE ═══════════════════════ -->
-<h2 align="center">🐍 Snake Eating My Commits</h2>
+<h2 align="center">🐍 Snake </h2>
 
 <p align="center">
   <picture>
