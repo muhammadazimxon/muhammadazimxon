@@ -19,7 +19,7 @@
 <h2 align="center">⚡ About Me</h2>
 
 ```kotlin
-object Muhammadazimxon : SE {
+object Muhammadazimxon : Developer {
 
     override val role      = "Software Developer"
     override val languages = listOf("Kotlin", "C++", "Java")
@@ -55,29 +55,18 @@ object Muhammadazimxon : SE {
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=muhammadazimxon&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=C711E1&icon_color=7F52FF&text_color=ffffff&rank_icon=github" alt="GitHub Stats"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadazimxon&layout=compact&langs_count=6&theme=radical&hide_border=true&bg_color=0D1117&title_color=C711E1&text_color=ffffff" alt="Top Languages"/>
+  <img height="175" src="https://raw.githubusercontent.com/muhammadazimxon/muhammadazimxon/output/stats.svg" alt="GitHub Stats"/>
+  <img height="175" src="https://raw.githubusercontent.com/muhammadazimxon/muhammadazimxon/output/top-langs.svg" alt="Top Languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=muhammadazimxon&theme=radical&hide_border=true&background=0D1117&ring=C711E1&fire=E44857&currStreakLabel=C711E1&sideLabels=7F52FF&dates=8B949E" alt="GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadazimxon&bg_color=0D1117&color=C711E1&line=7F52FF&point=E44857&area=true&area_color=7F52FF&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph"/>
-</p>
-
-<!-- ═══════════════════════ TROPHIES ═══════════════════════ -->
-<h2 align="center">🏆 Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muhammadazimxon&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies"/>
-</p>
-
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ═══════════════════════ SNAKE ═══════════════════════ -->
-<h2 align="center">🐍 Snake </h2>
+<h2 align="center">🐍 Snake Eating My Commits</h2>
 
 <p align="center">
   <picture>
