@@ -22,9 +22,9 @@
 object Muhammadazimxon : Developer {
 
     override val role      = "Software Developer"
-    override val languages = listOf("Kotlin", "C++", "Java")
-    override val web       = listOf("HTML5", "CSS3")
-    override val tools     = listOf("Git", "GitHub")
+    override val languages = listOf("Kotlin", ".NET", "C++", "Java")
+    override val web       = listOf("HTML5", "CSS3", "Javascript", "React.js")
+    override val tools     = listOf("Git", "GitHub", "Slack", "Jira")
 
     override val motto = "Coding, like poetry, should be short and concise 💎"
 
@@ -45,7 +45,7 @@ object Muhammadazimxon : Developer {
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ═══════════════════════ 3D CONTRIBUTIONS ═══════════════════════ -->
-<h2 align="center">🌆 My Contribution City</h2>
+<h2 align="center">🌆 My Contributions</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/muhammadazimxon/muhammadazimxon/output/profile-night-rainbow.svg" width="100%" alt="3D Contributions"/>
@@ -66,7 +66,7 @@ object Muhammadazimxon : Developer {
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ═══════════════════════ SNAKE ═══════════════════════ -->
-<h2 align="center">🐍 Snake Eating My Commits</h2>
+<h2 align="center">🐍 Snake </h2>
 
 <p align="center">
   <picture>
